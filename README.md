@@ -10,7 +10,7 @@ changed and booked part by part with SeamTrip's partners.
 **Claude Code (plugin)**
 
 ```
-/plugin marketplace add iamsrkg/seamtrip-plugins
+/plugin marketplace add Seamtrip/seamtrip-plugins
 /plugin install seamtrip@seamtrip
 ```
 
