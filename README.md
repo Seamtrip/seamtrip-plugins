@@ -11,7 +11,7 @@ changed and booked part by part with SeamTrip's partners.
 
 ```
 /plugin marketplace add Seamtrip/seamtrip-plugins
-/plugin install seamtrip-thailand@seamtrip-plugins
+/plugin install seamtrip@seamtrip
 ```
 
 **Claude, Claude Desktop, other MCP clients (connector)**
