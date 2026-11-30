@@ -1,0 +1,15 @@
+{
+  "name": "seamtrip",
+  "description": "SeamTrip plugins: plan a whole Thailand trip door to door and book each part with partners.",
+  "owner": {
+    "name": "SeamTrip",
+    "email": "hello@seamtrip.com"
+  },
+  "plugins": [
+    {
+      "name": "seamtrip",
+      "source": "./seamtrip",
+      "description": "Thailand trip planner: places and nights, stays, every ride between them with times and typical prices, things to do, and partner booking links."
+    }
+  ]
+}

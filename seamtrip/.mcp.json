@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seamtrip": {
+      "type": "http",
+      "url": "https://mcp.seamtrip.com/mcp"
+    }
+  }
+}

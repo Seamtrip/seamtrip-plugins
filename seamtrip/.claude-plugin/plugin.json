@@ -1,0 +1,27 @@
+{
+  "name": "seamtrip",
+  "displayName": "SeamTrip: Thailand trip planner",
+  "version": "1.0.0",
+  "description": "Plan a whole Thailand trip door to door with SeamTrip's travel data: places and nights, stay areas, every van, bus, train, ferry and flight between them with times and typical prices, things to do, and partner booking links for each part.",
+  "author": {
+    "name": "SeamTrip",
+    "email": "hello@seamtrip.com",
+    "url": "https://seamtrip.com"
+  },
+  "homepage": "https://seamtrip.com",
+  "repository": "https://github.com/iamsrkg/seamtrip-plugins",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "thailand",
+    "itinerary",
+    "trip-planner",
+    "transport",
+    "southeast-asia"
+  ],
+  "documentationUrl": "https://seamtrip.com/mcp",
+  "supportUrl": "https://seamtrip.com/contact",
+  "privacyPolicyUrl": "https://seamtrip.com/privacy",
+  "termsOfServiceUrl": "https://seamtrip.com/terms",
+  "icon": "./icon.png"
+}
